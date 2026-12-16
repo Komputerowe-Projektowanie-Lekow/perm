@@ -1,0 +1,15 @@
+# Release manifest: pins the Hugging Face revisions and the SHA-256 of the weights.
+model_version: perm-1.0-mono
+weights:
+  repo: telplex/perm                 # Hugging Face model repository (weights, configs, model cards; no source code)
+  revision: 146781d7a76cf01cdb69ad62eb68d3e62192c95b   # immutable commit pin
+  file: checkpoints/perm-1-mono.safetensors
+  sha256: fbf554fb1a049c06bb82f43c5e501ca1d90b1aa864ec66af866fbf50bb3e3d93
+  license: CC-BY-NC-4.0
+benchmark:
+  repo: telplex/perm-bench
+  revision: 1f95f2c0982f7e81bf9b1a14327cfcee11d1b4b8   # immutable commit pin
+external_encoders:                   # third-party weights required as inputs; downloaded from their official sources, not redistributed here
+  - {name: CheMeleon, license: MIT, source: "https://zenodo.org/records/15460715", md5: 6a80b54fdb7de37ef0374d302f01e8ce}
+  - {name: Uni-Mol v1, license: MIT, source: "https://huggingface.co/dptech/Uni-Mol-Models", file: mol_pre_all_h_220816.pt}
+  - {name: MoLFormer-XL-both-10pct, license: Apache-2.0, source: "https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct", revision: 361063d0ad524ef77cf39b08469f6be770dc550f}

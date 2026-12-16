@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "cpu": "AMD EPYC 7702 64-Core Processor",
+  "logical_cpus": 256,
+  "torch": "2.13.0+cpu",
+  "rdkit": "2026.09.2",
+  "python": "3.13.18",
+  "date": "2026-12-03",
+  "note": "whole-node interactive SLURM allocation (2x64 cores), other processes of the same allocation running (load average ~14); wall-clock, effort 1/4, fp32"
+ },
+ "results": [
+  {
+   "threads": 1,
+   "n_input": 154,
+   "n_ok": 154,
+   "load_s": 1.9,
+   "seconds_best": 364.19,
+   "seconds_runs": [
+    364.19,
+    392.96
+   ],
+   "mol_per_s": 0.423,
+   "s_per_mol": 2.365,
+   "stage_s_per_run": {
+    "features": 71.98,
+    "encoders": 79.08,
+    "network": 226.48
+   },
+   "peak_rss_gb": 2.96
+  },
+  {
+   "threads": 4,
+   "n_input": 154,
+   "n_ok": 154,
+   "load_s": 1.7,
+   "seconds_best": 191.37,
+   "seconds_runs": [
+    210.59,
+    191.37
+   ],
+   "mol_per_s": 0.805,
+   "s_per_mol": 1.243,
+   "stage_s_per_run": {
+    "features": 72.39,
+    "encoders": 35.14,
+    "network": 92.47
+   },
+   "peak_rss_gb": 2.97
+  },
+  {
+   "threads": 8,
+   "n_input": 154,
+   "n_ok": 154,
+   "load_s": 1.8,
+   "seconds_best": 144.86,
+   "seconds_runs": [
+    144.86,
+    145.36
+   ],
+   "mol_per_s": 1.063,
+   "s_per_mol": 0.941,
+   "stage_s_per_run": {
+    "features": 71.81,
+    "encoders": 20.96,
+    "network": 51.33
+   },
+   "peak_rss_gb": 2.95
+  },
+  {
+   "threads": 16,
+   "n_input": 154,
+   "n_ok": 154,
+   "load_s": 1.8,
+   "seconds_best": 114.07,
+   "seconds_runs": [
+    121.25,
+    114.07
+   ],
+   "mol_per_s": 1.35,
+   "s_per_mol": 0.741,
+   "stage_s_per_run": {
+    "features": 72.03,
+    "encoders": 17.38,
+    "network": 27.22
+   },
+   "peak_rss_gb": 2.91
+  }
+ ]
+}

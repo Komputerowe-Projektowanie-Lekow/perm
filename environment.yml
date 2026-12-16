@@ -1,0 +1,20 @@
+name: perm
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.13
+  - pip
+  - numpy=2.2.6
+  - pandas=3.0.6
+  - pyyaml
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cpu   # CPU-only wheels: no CUDA, no Triton
+      - torch==2.13.0+cpu
+      - safetensors==0.8.0
+      - transformers==5.24.0
+      - tokenizers==0.23.3
+      - rdkit==2026.9.2          # exact, from the PyPI wheel (bundles its own libs, as cuik-molmaker expects); conformer features differ between RDKit patch releases
+      - chemprop==2.3.1          # requires cuik-molmaker-pin==2026.9.2, consistent with the rdkit pin above
+      - unimol_tools==0.1.6
+      - dimorphite_dl==2.1.0     # exact: protonation gate decisions for borderline molecules depend on it
