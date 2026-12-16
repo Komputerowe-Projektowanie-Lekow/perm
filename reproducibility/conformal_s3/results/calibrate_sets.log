@@ -1,0 +1,4 @@
+q         n0= 1255 n1= 1315  t0=0.660609 t1=0.659468  ->  negative p < 0.3405 | uncertain 0.3405 <= p <= 0.6606 | positive p > 0.6606   (uncertain share on OOF: 0.529)
+ret_tolc  n0= 2834 n1= 2571  t0=0.653915 t1=0.701765  ->  negative p < 0.2982 | uncertain 0.2982 <= p <= 0.6539 | positive p > 0.6539   (uncertain share on OOF: 0.228)
+ret_wt    n0= 4130 n1= 1274  t0=0.429288 t1=0.870881  ->  negative p < 0.1291 | uncertain 0.1291 <= p <= 0.4293 | positive p > 0.4293   (uncertain share on OOF: 0.327)
+written s3_sets90.json

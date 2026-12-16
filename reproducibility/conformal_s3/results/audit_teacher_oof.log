@@ -1,0 +1,18 @@
+
+== q: n=2570, share of class 1 = 0.512
+  marginal  : coverage overall 0.900 | Y=0 0.900 | Y=1 0.900 | singletons 0.474 (only "0": 0.231, only "1": 0.244) | both 0.526 | empty 0.000
+  Mondrian  : coverage overall 0.901 | Y=0 0.900 | Y=1 0.901 | singletons 0.474 (only "0": 0.230, only "1": 0.243) | both 0.526 | empty 0.000
+  20 bins (pooled nested folds): observed rate inside band 17/20
+  band centring: mean |isotonic - p| = 0.033; p inside [lo,hi] for 0.801 of molecules; p outside: 0.199
+
+== ret_tolc: n=5405, share of class 1 = 0.476
+  marginal  : coverage overall 0.899 | Y=0 0.911 | Y=1 0.886 | singletons 0.773 (only "0": 0.414, only "1": 0.359) | both 0.227 | empty 0.000
+  Mondrian  : coverage overall 0.901 | Y=0 0.902 | Y=1 0.900 | singletons 0.769 (only "0": 0.395, only "1": 0.374) | both 0.231 | empty 0.000
+  20 bins (pooled nested folds): observed rate inside band 20/20
+  band centring: mean |isotonic - p| = 0.016; p inside [lo,hi] for 0.918 of molecules; p outside: 0.082
+
+== ret_wt: n=5404, share of class 1 = 0.236
+  marginal  : coverage overall 0.899 | Y=0 0.975 | Y=1 0.655 | singletons 0.804 (only "0": 0.723, only "1": 0.081) | both 0.196 | empty 0.000
+  Mondrian  : coverage overall 0.902 | Y=0 0.902 | Y=1 0.900 | singletons 0.672 (only "0": 0.477, only "1": 0.194) | both 0.328 | empty 0.000
+  20 bins (pooled nested folds): observed rate inside band 19/20
+  band centring: mean |isotonic - p| = 0.029; p inside [lo,hi] for 0.586 of molecules; p outside: 0.414

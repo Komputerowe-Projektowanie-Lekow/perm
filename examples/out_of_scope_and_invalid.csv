@@ -1,0 +1,22 @@
+id,smiles
+aspirin,CC(=O)Oc1ccccc1C(=O)O
+ibuprofen,CC(C)Cc1ccc(C(C)C(=O)O)cc1
+sulfamethoxazole,Cc1cc(NS(=O)(=O)c2ccc(N)cc2)no1
+benzylpenicillin,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O
+ciprofloxacin,O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O
+levofloxacin,C[C@H]1COc2c(N3CCN(C)CC3)c(F)cc3c(=O)c(C(=O)O)cn1c23
+ampicillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O
+glycine,NCC(=O)O
+not_a_smiles,not_a_smiles
+empty,
+unclosed_ring,C1CC
+bad_paren,c1ccc(cc1
+alkane_70,CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+cisplatin,N[Pt](N)(Cl)Cl
+methyl_radical,[CH3]
+name_after_space,CCO ethanol
+non_ascii_character,CCÖ
+boronic_acid,B(O)(O)c1ccccc1
+two_molecules,CC(C)NCC(O)COc1cccc2ccccc12.CC(=O)Nc1ccc(O)cc1
+ligand_plus_copper,C1COCCOCCOCCOCCOCCO1.[Cu+2]
+water,O

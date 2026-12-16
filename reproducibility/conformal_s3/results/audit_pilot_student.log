@@ -1,0 +1,48 @@
+
+== q: fold 0, n=496, share Y=1 0.478
+  Brier: teacher (OOF) 0.1965 | student 0.1995   (pilot reference: q .1994, ret_tolc .1410, ret_wt .1333)
+  student - teacher (both out of sample): MAE 0.064, p95 0.157, bias +0.007, r 0.931
+  teacher    marginal  : coverage 0.891 | Y=0 0.892 | Y=1 0.890 | singletons 0.508 | both 0.492
+  teacher    Mondrian  : coverage 0.891 | Y=0 0.892 | Y=1 0.890 | singletons 0.508 | both 0.492
+  student    marginal  : coverage 0.915 | Y=0 0.915 | Y=1 0.916 | singletons 0.421 | both 0.579
+  student    Mondrian  : coverage 0.915 | Y=0 0.915 | Y=1 0.916 | singletons 0.421 | both 0.579
+  band teacher    dilation 0.00: bins inside band 5/8, mean width 0.102
+  band teacher    dilation 0.05: bins inside band 6/8, mean width 0.211
+  band teacher    dilation 0.10: bins inside band 8/8, mean width 0.317
+  band student    dilation 0.00: bins inside band 3/8, mean width 0.099
+  band student    dilation 0.05: bins inside band 6/8, mean width 0.201
+  band student    dilation 0.10: bins inside band 7/8, mean width 0.316
+  Mondrian cut points: from teacher t0=0.659 t1=0.659  | with student noise t0=0.649 t1=0.630  (t0+t1 >= 1 => no empty sets: True / True)
+  student, Mondrian with noise: coverage 0.903 | Y=0 0.903 | Y=1 0.903 | singletons 0.450 | both 0.550 | empty 0.000
+
+== ret_tolc: fold 0, n=1046, share Y=1 0.474
+  Brier: teacher (OOF) 0.1370 | student 0.1410   (pilot reference: q .1994, ret_tolc .1410, ret_wt .1333)
+  student - teacher (both out of sample): MAE 0.063, p95 0.199, bias -0.000, r 0.960
+  teacher    marginal  : coverage 0.897 | Y=0 0.905 | Y=1 0.887 | singletons 0.773 | both 0.227
+  teacher    Mondrian  : coverage 0.902 | Y=0 0.898 | Y=1 0.905 | singletons 0.763 | both 0.237
+  student    marginal  : coverage 0.900 | Y=0 0.896 | Y=1 0.903 | singletons 0.753 | both 0.247
+  student    Mondrian  : coverage 0.899 | Y=0 0.884 | Y=1 0.915 | singletons 0.750 | both 0.250
+  band teacher    dilation 0.00: bins inside band 7/8, mean width 0.076
+  band teacher    dilation 0.05: bins inside band 8/8, mean width 0.172
+  band teacher    dilation 0.10: bins inside band 8/8, mean width 0.255
+  band student    dilation 0.00: bins inside band 6/8, mean width 0.078
+  band student    dilation 0.05: bins inside band 8/8, mean width 0.174
+  band student    dilation 0.10: bins inside band 8/8, mean width 0.258
+  Mondrian cut points: from teacher t0=0.655 t1=0.700  | with student noise t0=0.683 t1=0.708  (t0+t1 >= 1 => no empty sets: True / True)
+  student, Mondrian with noise: coverage 0.909 | Y=0 0.902 | Y=1 0.917 | singletons 0.723 | both 0.277 | empty 0.000
+
+== ret_wt: fold 0, n=1046, share Y=1 0.251
+  Brier: teacher (OOF) 0.1315 | student 0.1333   (pilot reference: q .1994, ret_tolc .1410, ret_wt .1333)
+  student - teacher (both out of sample): MAE 0.052, p95 0.157, bias -0.001, r 0.948
+  teacher    marginal  : coverage 0.897 | Y=0 0.978 | Y=1 0.654 | singletons 0.807 | both 0.193
+  teacher    Mondrian  : coverage 0.907 | Y=0 0.911 | Y=1 0.897 | singletons 0.661 | both 0.339
+  student    marginal  : coverage 0.891 | Y=0 0.980 | Y=1 0.627 | singletons 0.800 | both 0.200
+  student    Mondrian  : coverage 0.920 | Y=0 0.914 | Y=1 0.935 | singletons 0.629 | both 0.371
+  band teacher    dilation 0.00: bins inside band 5/8, mean width 0.064
+  band teacher    dilation 0.05: bins inside band 7/8, mean width 0.168
+  band teacher    dilation 0.10: bins inside band 8/8, mean width 0.255
+  band student    dilation 0.00: bins inside band 6/8, mean width 0.068
+  band student    dilation 0.05: bins inside band 8/8, mean width 0.172
+  band student    dilation 0.10: bins inside band 8/8, mean width 0.259
+  Mondrian cut points: from teacher t0=0.429 t1=0.874  | with student noise t0=0.420 t1=0.875  (t0+t1 >= 1 => no empty sets: True / True)
+  student, Mondrian with noise: coverage 0.917 | Y=0 0.911 | Y=1 0.935 | singletons 0.632 | both 0.368 | empty 0.000
